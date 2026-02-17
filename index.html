@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete Docker Tutorial - Learn Docker from basics to advanced concepts">
+    <title>Docker Tutorial - Complete Guide</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo">🐳</span>
+                <span class="brand-text">Docker Tutorial</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#tutorials" class="nav-link">Tutorials</a></li>
+                <li><a href="#commands" class="nav-link">Commands</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Master Docker in 2026</h1>
+                <p class="hero-subtitle">Learn containerization from basics to advanced concepts</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('tutorials')">Get Started</button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('commands')">View Commands</button>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="8">0</div>
+                    <div class="stat-label">Tutorials</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="100">0</div>
+                    <div class="stat-label">Commands</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Examples</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">What is Docker?</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">📦</div>
+                    <h3>Containerization</h3>
+                    <p>Package applications with all dependencies into lightweight, portable containers that run consistently across any environment.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Fast Deployment</h3>
+                    <p>Deploy applications in seconds instead of minutes. Scale up or down instantly based on demand.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🔒</div>
+                    <h3>Isolated & Secure</h3>
+                    <p>Each container runs in isolation, providing security and preventing conflicts between applications.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🌐</div>
+                    <h3>Cross-Platform</h3>
+                    <p>Write once, run anywhere. Docker containers work on Windows, Mac, Linux, and cloud platforms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tutorials Section -->
+    <section id="tutorials" class="tutorials">
+        <div class="container">
+            <h2 class="section-title">Tutorial Modules</h2>
+            <p class="section-subtitle">Complete learning path from beginner to expert</p>
+            
+            <div class="tutorials-grid">
+                <div class="tutorial-card" data-level="beginner">
+                    <div class="tutorial-header">
+                        <span class="tutorial-badge">Beginner</span>
+                        <span class="tutorial-number">01</span>
+                    </div>
+                    <h3>Docker Basics</h3>
+                    <p>Installation, first container, basic commands, and understanding Docker architecture.</p>
+                    <ul class="tutorial-topics">
+                        <li>✓ Installation Guide</li>
+                        <li>✓ First Container</li>
+                        <li>✓ Basic Commands</li>
+                        <li>✓ Container Lifecycle</li>
+                    </ul>
+                    <button class="btn-tutorial" onclick="openTutorial('01-docker-basics.md')">Start Learning</button>
+                </div>
+
+                <div class="tutorial-card" data-level="beginner">
+                    <div class="tutorial-header">
+                        <span class="tutorial-badge">Beginner</span>
+                        <span class="tutorial-number">02</span>
+                    </div>
+                    <h3>Images & Dockerfile</h3>
+                    <p>Creating custom images, Dockerfile syntax, building and managing images.</p>
+                    <ul class="tutorial-topics">
+                        <li>✓ Dockerfile Instructions</li>
+                        <li>✓ Building Images</li>
+                        <li>✓ Layer Management</li>
+                        <li>✓ Real-World Examples</li>
+                    </ul>
+                    <button class="btn-tutorial" onclick="openTutorial('02-docker-images-and-dockerfile.md')">Start Learning</button>
+                </div>
+
+                <div class="tutorial-card" data-level="intermediate">
+                    <div class="tutorial-header">
+                        <span class="tutorial-badge">Intermediate</span>
+                        <span class="tutorial-number">03</span>
+                    </div>
+                    <h3>Container Management</h3>
+                    <p>Running, monitoring, and managing containers in production environments.</p>
+                    <ul class="tutorial-topics">
+                        <li>✓ Port Mapping</li>
+                        <li>✓ Environment Variables</li>
+                        <li>✓ Resource Limits</li>
+                        <li>✓ Logging & Monitoring</li>
+                    </ul>
+                    <button class="btn-tutorial" onclick="openTutorial('03-docker-containers.md')">Start Learning</button>
+                </div>
+
+                <div class="tutorial-card" data-level="intermediate">
+                    <div class="tutorial-header">
+                        <span class="tutorial-badge">Intermediate</span>
+                        <span class="tutorial-number">04</span>
+                    </div>
+                    <h3>Networking & Storage</h3>
+                    <p>Container networking, volumes, and persistent data management.</p>
+                    <ul class="tutorial-topics">
+                        <li>✓ Network Types</li>
+                        <li>✓ Volume Management</li>
+                        <li>✓ Data Persistence</li>
+                        <li>✓ Network Scenarios</li>
+                    </ul>
+                    <button class="btn-tutorial" onclick="openTutorial('04-networking-and-storage.md')">Start Learning</button>
+                </div>
+
+                <div class="tutorial-card" data-level="intermediate">
+                    <div class="tutorial-header">
+                        <span class="tutorial-badge">Intermediate</span>
+                        <span class="tutorial-number">05</span>
+                    </div>
+                    <h3>Docker Compose</h3>
+                    <p>Multi-container applications, service orchestration, and compose files.</p>
+                    <ul class="tutorial-topics">
+                        <li>✓ Compose Syntax</li>
+                        <li>✓ Multi-Container Apps</li>
+                        <li>✓ Service Dependencies</li>
+                        <li>✓ Real Stacks (LAMP/MEAN)</li>
+                    </ul>
+                    <button class="btn-tutorial" onclick="openTutorial('05-docker-compose.md')">Start Learning</button>
+                </div>
+
+                <div class="tutorial-card" data-level="intermediate">
+                    <div class="tutorial-header">
+                        <span class="tutorial-badge">Intermediate</span>
+                        <span class="tutorial-number">06</span>
+                    </div>
+                    <h3>Registry & Hub</h3>
+                    <p>Docker Hub, private registries, and image distribution.</p>
+                    <ul class="tutorial-topics">
+                        <li>✓ Docker Hub</li>
+                        <li>✓ Private Registries</li>
+                        <li>✓ Cloud Registries (ECR/GCR)</li>
+                        <li>✓ Image Publishing</li>
+                    </ul>
+                    <button class="btn-tutorial" onclick="openTutorial('06-docker-registry-and-hub.md')">Start Learning</button>
+                </div>
+
+                <div class="tutorial-card" data-level="advanced">
+                    <div class="tutorial-header">
+                        <span class="tutorial-badge">Advanced</span>
+                        <span class="tutorial-number">07</span>
+                    </div>
+                    <h3>Advanced Concepts</h3>
+                    <p>Multi-stage builds, BuildKit, Swarm, security, and optimization.</p>
+                    <ul class="tutorial-topics">
+                        <li>✓ Multi-Stage Builds</li>
+                        <li>✓ Docker Swarm</li>
+                        <li>✓ Health Checks</li>
+                        <li>✓ Security Best Practices</li>
+                    </ul>
+                    <button class="btn-tutorial" onclick="openTutorial('07-advanced-concepts.md')">Start Learning</button>
+                </div>
+
+                <div class="tutorial-card" data-level="advanced">
+                    <div class="tutorial-header">
+                        <span class="tutorial-badge">Reference</span>
+                        <span class="tutorial-number">08</span>
+                    </div>
+                    <h3>CLI Reference & Best Practices</h3>
+                    <p>Complete command reference, best practices, and production tips.</p>
+                    <ul class="tutorial-topics">
+                        <li>✓ Complete CLI Reference</li>
+                        <li>✓ Best Practices</li>
+                        <li>✓ Production Checklist</li>
+                        <li>✓ Troubleshooting Guide</li>
+                    </ul>
+                    <button class="btn-tutorial" onclick="openTutorial('08-cli-reference-and-best-practices.md')">Start Learning</button>
+                </div>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">All Tutorials</button>
+                <button class="filter-btn" data-filter="beginner">Beginner</button>
+                <button class="filter-btn" data-filter="intermediate">Intermediate</button>
+                <button class="filter-btn" data-filter="advanced">Advanced</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commands Section -->
+    <section id="commands" class="commands">
+        <div class="container">
+            <h2 class="section-title">Essential Docker Commands</h2>
+            <p class="section-subtitle">Quick reference for commonly used Docker commands</p>
+            
+            <div class="commands-grid">
+                <div class="command-category">
+                    <h3><span class="category-icon">📦</span> Container Commands</h3>
+                    <div class="command-list">
+                        <div class="command-item">
+                            <code>docker run -d nginx</code>
+                            <span class="command-desc">Run container in detached mode</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker ps</code>
+                            <span class="command-desc">List running containers</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker stop &lt;id&gt;</code>
+                            <span class="command-desc">Stop a container</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker exec -it &lt;id&gt; bash</code>
+                            <span class="command-desc">Execute command in container</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker logs -f &lt;id&gt;</code>
+                            <span class="command-desc">Follow container logs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="command-category">
+                    <h3><span class="category-icon">🖼️</span> Image Commands</h3>
+                    <div class="command-list">
+                        <div class="command-item">
+                            <code>docker build -t myapp .</code>
+                            <span class="command-desc">Build image from Dockerfile</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker images</code>
+                            <span class="command-desc">List all images</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker pull nginx</code>
+                            <span class="command-desc">Download image from registry</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker push myapp:latest</code>
+                            <span class="command-desc">Upload image to registry</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker rmi &lt;id&gt;</code>
+                            <span class="command-desc">Remove an image</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="command-category">
+                    <h3><span class="category-icon">🌐</span> Network Commands</h3>
+                    <div class="command-list">
+                        <div class="command-item">
+                            <code>docker network create mynet</code>
+                            <span class="command-desc">Create a network</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker network ls</code>
+                            <span class="command-desc">List all networks</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker network inspect mynet</code>
+                            <span class="command-desc">View network details</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker network connect mynet &lt;id&gt;</code>
+                            <span class="command-desc">Connect container to network</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="command-category">
+                    <h3><span class="category-icon">💾</span> Volume Commands</h3>
+                    <div class="command-list">
+                        <div class="command-item">
+                            <code>docker volume create mydata</code>
+                            <span class="command-desc">Create a volume</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker volume ls</code>
+                            <span class="command-desc">List all volumes</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker volume inspect mydata</code>
+                            <span class="command-desc">View volume details</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker volume rm mydata</code>
+                            <span class="command-desc">Remove a volume</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="command-category">
+                    <h3><span class="category-icon">🔧</span> Docker Compose</h3>
+                    <div class="command-list">
+                        <div class="command-item">
+                            <code>docker-compose up -d</code>
+                            <span class="command-desc">Start services in background</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker-compose down</code>
+                            <span class="command-desc">Stop and remove services</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker-compose logs -f</code>
+                            <span class="command-desc">Follow service logs</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker-compose ps</code>
+                            <span class="command-desc">List running services</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="command-category">
+                    <h3><span class="category-icon">🧹</span> Cleanup Commands</h3>
+                    <div class="command-list">
+                        <div class="command-item">
+                            <code>docker system prune</code>
+                            <span class="command-desc">Remove unused data</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker container prune</code>
+                            <span class="command-desc">Remove stopped containers</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker image prune -a</code>
+                            <span class="command-desc">Remove all unused images</span>
+                        </div>
+                        <div class="command-item">
+                            <code>docker volume prune</code>
+                            <span class="command-desc">Remove unused volumes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="command-search">
+                <input type="text" id="commandSearch" placeholder="Search for a command..." class="search-input">
+                <button class="search-btn" onclick="searchCommands()">🔍 Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-subtitle">Have questions? Want to contribute? Reach out!</p>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>contact@dockertutorial.com</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">💬</div>
+                    <h3>Discord</h3>
+                    <p>Join our community</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🐙</div>
+                    <h3>GitHub</h3>
+                    <p>github.com/docker-tutorial</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>🐳 Docker Tutorial</h4>
+                    <p>Your complete guide to mastering Docker containerization.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#tutorials">Tutorials</a></li>
+                        <li><a href="#commands">Commands</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://docs.docker.com" target="_blank">Docker Docs</a></li>
+                        <li><a href="https://hub.docker.com" target="_blank">Docker Hub</a></li>
+                        <li><a href="#tutorials">All Tutorials</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Docker Tutorial. All rights reserved. | Made with ❤️ for the community</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTop" class="scroll-top" onclick="scrollToTop()">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
